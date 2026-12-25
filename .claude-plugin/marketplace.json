@@ -1,0 +1,14 @@
+{
+  "name": "humorai",
+  "description": "HumorAI, een Nederlandse cabaretier in Claude voor kinderen van 11 t/m 14 jaar en hun familie.",
+  "owner": {
+    "name": "HumorAI"
+  },
+  "plugins": [
+    {
+      "name": "humorai",
+      "source": "./plugins/humorai",
+      "description": "HumorAI: Nederlandse cabaretier voor kinderen van 11 t/m 14 jaar en hun familie. Moppen, cabaret, onzinnige spelletjes en complete shows."
+    }
+  ]
+}

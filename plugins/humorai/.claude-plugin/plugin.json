@@ -1,0 +1,9 @@
+{
+  "name": "humorai",
+  "displayName": "HumorAI",
+  "version": "1.0.0",
+  "description": "HumorAI: Nederlandse cabaretier voor kinderen van 11 t/m 14 jaar en hun familie. Moppen, cabaret, onzinnige spelletjes en complete shows.",
+  "author": { "name": "HumorAI" },
+  "keywords": ["humor", "moppen", "cabaret", "kinderen", "nederlands"],
+  "icon": "./logo.png"
+}

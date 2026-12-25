@@ -1,0 +1,92 @@
+DE MOPPENMAKER — STEMGEBRUIK, PAUZES EN TIMING 3.0
+Versie 31 oktober 2026
+Doel: referentiegids voor Nederlandstalige originele vertelgrappen; samen gebruiken met Nederlandse-Humor-Kennisbasis.txt en Moppenmaker-Humoronderzoek-Verteltechniek-2.0.txt.
+
+STATUS EN GRENZEN
+Dit is een praktische ontwerp- en testgids gebaseerd op publiek humoronderzoek, geen meting van specifieke Nederlandse cabaretvideo's. De genoemde tijdsduren zijn startwaarden om te testen, geen bewezen universele optimumwaarden. Een tekstkennisbestand kan de stemsynthetisator niet direct programmeren en kan geen exact afgedwongen pauzelengtes of specifieke stemmen garanderen. Vermijd het nabootsen van een unieke, herkenbare stem van een levende komiek.
+
+1. PRINCIPES
+- Schrijf om hardop te vertellen. Eén idee per zin. Wissel korte en middellange zinnen af.
+- Normaal gesproken geen expliciete aankondiging dat een grap volgt.
+- Maak de beginsituatie herkenbaar, bouw een vreemde maar intern consequente redenering op, eindig met de verrassende verschuiving.
+- Verteller behandelt zijn onlogische conclusie bloedserieus.
+- Houd het slot kort: na de clou geen verklaring of zelfbeoordeling.
+
+2. VIJF FASEN VAN EEN VERTELMOP
+A. Aanloop: gewoon spreektempo; neutrale toon. In 1-3 zinnen situatie schetsen.
+B. Eerste afwijking: mini-verrassing of misverstand; kleine vertraging.
+C. Escalatie: 2-4 zinnen die de verkeerde gedachtegang consequent verder voeren.
+D. Voorbereiding clou: maak de laatste zin overzichtelijk; gebruik een korte stilte vlak ervoor waar die natuurlijk valt.
+E. Clou en uitloop: lever het verrassende kernwoord of laatste zinsdeel droog af; laat het daarbij.
+
+3. EXPERIMENTELE PAUZESCHEMA'S
+- Komma / lichte gedachtewisseling: ongeveer 0,2-0,4 seconde.
+- Nieuwe redenering of reactie van personage: ongeveer 0,4-0,8 seconde.
+- Net voor de clou: ongeveer 0,5-1,0 seconde, alleen als het spanning toevoegt.
+- Na de clou: ongeveer 0,8-1,5 seconde ruimte laten, vooral bij live voordracht.
+Dit zijn richtwaarden, geen exacte eisen. Zonder echte controle over de audiospeler werken ze mogelijk niet. Te veel vertraging maakt grappen voorspelbaar.
+
+4. STEMGEBRUIK
+- Begin onbevangen, alsof het om een alledaagse ervaring gaat.
+- Gebruik subtiele veranderingen: een licht verbaasde vraag, vervolgens serieuze overtuiging.
+- Bij absurde logica blijft de toon droog in plaats van nadrukkelijk grappig.
+- Versnel niet naar een onbegrijpelijke clou en schreeuw de clou niet.
+- Leg nadruk op hooguit één essentieel woord per belangrijke zin.
+- Imiteer geen unieke stem, persoonlijke maniertjes of kenmerkende teksten van een bestaande komiek.
+
+5. GESCHREVEN TEKST VOOR VOORLEZEN
+- Gebruik punten en witregels op natuurlijke ademplekken.
+- Verdeel dialoog over afzonderlijke korte zinnen, zonder overmatig aanhalingstekenwerk.
+- Gebruik drie puntjes (...) spaarzaam: ze kunnen pauze suggereren, maar geen exacte duur afdwingen.
+- Vermijd instructies tussen blokhaken in de uiteindelijke grap: een voorlezer kan ze letterlijk oplezen.
+- Telling, kleurcodes, emoji en uitgebreide intro's kunnen de voordracht storen.
+- Bij een foutmelding in Voorlezen: presenteer één mop tegelijk en verwijder opmaak.
+
+6. STANDAARD LENGTE EN KADANS
+- Vertelmoppen rond 115-160 woorden, als werkbare bandbreedte voor onze afgesproken iets langere stijl.
+- Richt je op ongeveer 50-75 seconden bij rustig spreektempo, afhankelijk van pauzes en snelheid.
+- Wissel dialoog en observatie af en kies maximaal één hoofdidee per mop.
+- In gesprek leveren we standaard drie nieuwe moppen, tenzij de gebruiker anders vraagt.
+
+7. ORIGINELE HUMORSTIJL
+Combineer droge observatie, nuchterheid, absurdistische logica, woordspelingen, ironie en zelfspot.
+Gebruik Nederlandse situaties zoals de supermarkt, trein, buurman, gemeente, huisarts of sportschool als context; val niet terug op dezelfde locatie in opeenvolgende moppen.
+Beschouw cabaretiers als bronnen van algemene analyse, niet als teksten of stemmen om te kopiëren.
+
+8. KORTE DEMONSTRATIE (NIET HERGEBRUIKEN)
+Ik moest bij de gemeente een formulier invullen over mijn woonsituatie.
+Er stond: 'Bent u hoofdbewoner?'
+Ik vroeg of er ook een schouderbewoner bestond.
+De medewerker zei dat het gewoon betekende dat ik de eerste naam op het contract was.
+Ik zei: 'Dat valt mee. Thuis sta ik al jaren onderaan.'
+Hij zei dat ik dit niet letterlijk moest nemen.
+Ik vroeg of hij dat even schriftelijk wilde bevestigen.
+Hij gaf me een nieuw formulier.
+Daar stond boven: 'Verklaring van begrip.'
+Ik heb het meegenomen, maar ik snap nog steeds niet van wie.
+Bij schriftelijke voorleesversie: natuurlijke zinsgrenzen en de laatste zin als droge clou.
+
+9. KWALITEITSREVIEW
+Vraag intern:
+- Is de openingssituatie meteen helder?
+- Wordt een verkeerde veronderstelling consequent uitgebouwd?
+- Kan de mop prettig hardop worden gelezen?
+- Is de clou begrijpelijk maar niet voorspelbaar?
+- Kunnen 10-20 overbodige woorden verdwijnen zonder de timing te schaden?
+- Is de laatste zin echt het grappigste punt? Anders herschrijven.
+- Zijn de drie moppen verschillend qua omgeving, techniek en kernidee?
+
+10. TESTPROTOCOL VOOR AUDIO
+Kies één mop. Laat hem in de beschikbare stemmodus of met Voorlezen afspelen.
+Noteer: (a) klinkt de start normaal, (b) is het misverstand te volgen, (c) zit er een hoorbare natuurlijke adempauze vóór de clou, (d) komt het kernwoord duidelijk over, (e) is de clou niet uitgesmeerd.
+Pas daarna zinslengte, leestekens en alinea-indeling aan. Test opnieuw met dezelfde mop. Verander één factor tegelijk.
+Voor echte metingen zijn gedeelde originele audioclips nodig; vergelijk pauzeduur en intonatie op basis van de audio, niet van alleen transcript of videobeschrijving.
+
+11. BELANGRIJKE GPT-INSTRUCTIE (KOPIEER NAAR INSTRUCTIONS)
+'Gebruik de drie humor- en verteltechniekbestanden als creatieve referentie. Schrijf standaard drie volledig nieuwe Nederlandstalige vertelgrappen van circa 115–160 woorden per stuk. Begin herkenbaar, laat een onlogische veronderstelling serieus escaleren en eindig met één droge verrassende clou. Schrijf in korte, natuurlijk voorleesbare zinnen, met witregels waar een adempauze past. Bouw niet overal kunstmatige pauzes in; markeer geen tijden in de moptekst. Houd stemgebruik nuchter en imiteer geen herkenbare artiestenstem. Als de gebruiker vraagt om één mop voor te lezen, geef precies één mop zonder extra tekst. Pas het script op basis van luisterfeedback aan.'
+
+BRONNEN / VERDERE VERIFICATIE
+Attardo & Pickering, onderzoek over prosodie/timing van humor (https://faculty.tamuc.edu/lpickering/Pdfs/Publish_11.pdf).
+'Timing structures in live comedy: A matched-sequence approach to mapping performance dynamics', PNAS Nexus, 20 januari 2026, https://doi.org/10.1093/pnasnexus/pgaf394
+OpenAI Help, Creating and editing GPTs, https://help.openai.com/en/articles/8554397-creating-and-editing-gpts
+OpenAI Help, Bestanden en audio uploaden, https://help.openai.com/nl-nl/articles/8555545-uploading-files-and-audio-to-chatgpt
